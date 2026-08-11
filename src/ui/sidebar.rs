@@ -668,14 +668,14 @@ pub(super) fn render_sidebar_collapsed(app: &AppState, frame: &mut Frame, area: 
         let row_style = if is_selected {
             Style::default().bg(p.surface0)
         } else if is_active {
-            Style::default().bg(p.surface_dim)
+            Style::default().bg(p.surface1)
         } else {
             Style::default()
         };
         let num_style = if is_selected {
             Style::default().fg(p.overlay1).bg(p.surface0)
         } else if is_active {
-            Style::default().fg(p.text).bg(p.surface_dim)
+            Style::default().fg(p.text).bg(p.surface1)
         } else {
             Style::default().fg(p.overlay0)
         };
